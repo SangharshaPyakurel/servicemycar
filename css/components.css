@@ -1,0 +1,478 @@
+/* ============================================================
+   components.css — Reusable Component Styles
+   (Cards, Badges, Tabs, Testimonials, FAQ, etc.)
+   ============================================================ */
+
+/* ── Service Icon Cards (Quick Services Grid) ── */
+.service-icon-card {
+  position: relative;
+  height: 225px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 45px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.service-icon-card:hover {
+  background: var(--white);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--green);
+}
+
+.service-icon-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.service-label {
+  color: #0d0908;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 18px;
+  padding: 12px;
+  text-align: center;
+}
+.badge-offer {
+  position: absolute;
+  top: 9px;
+  left: 10px;
+  background: var(--green);
+  color: var(--white);
+  border-radius: var(--radius-sm);
+  padding: 5px 8px;
+  font-size: 9px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.more-services-card {
+  grid-column: span 3;
+  height: 225px;
+  background: var(--green-bg);
+  border: 1px solid #C7F0D4;
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.more-services-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 28px;
+  line-height: 100%;
+  font-style: italic;
+}
+
+.more-services-card h3 {
+  margin: 0;
+  color: var(--black);
+  font-size: 28px;
+  font-style: italic;
+  line-height: 100%;
+  font-weight: 500;
+}
+
+.more-services-card h3 span {
+  color: var(--green);
+  font-size: 28px;
+  font-style: italic;
+  line-height: 100%;
+  font-weight: 500;
+}
+
+/* ── Service Catalog Cards ── */
+.service-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition);
+}
+
+.service-card:hover {
+  border-color: var(--green-light);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.service-icon-box {
+  width: 65px;
+  height: 65px;
+  border-radius: var(--radius-lg);
+  background: var(--green-bg-tint);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  flex-shrink: 0;
+}
+
+.service-icon-box img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.service-card h3 {
+  margin: 0 0 12px;
+  color: var(--black);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.service-card p {
+  margin: 0 0 22px;
+  color: var(--dark);
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0%;
+  flex-grow: 1;
+}
+
+.service-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.service-price {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.price-label {
+  color: var(--green-light);
+  font-size: 14px;
+  line-height: 30px;
+  font-style: medium;
+  font-weight: 500;
+}
+
+.price-value {
+  color: var(--green-light);
+  font-size: 14px;
+  line-height: 30px;
+  font-style: medium;
+  font-weight: 500;
+}
+
+.mrp-price {
+  color: var(--muted);
+  font-size: 14px;
+  text-decoration: line-through;
+}
+
+/* ── Why Choose Features ── */
+.why-feature-item {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.why-icon-box {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radius-lg);
+  background: var(--green-bg-tint);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.why-icon-box img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.why-feature-item h3 {
+  margin: 0 0 10px;
+  color: var(--black);
+  font-size: 18px;
+  line-height: 30px;
+  font-weight: 600;
+}
+
+.why-feature-item p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+/* ── Brand Tabs & Cards ── */
+.brand-tabs {
+  display: flex;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  width: max-content;
+}
+
+.brand-tab {
+  min-width: 92px;
+  height: 66px;
+  padding: 0 20px;
+  border: none;
+  border-right: 1px solid var(--border);
+  background: var(--white);
+  color: var(--black);
+  font-family: var(--font);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.brand-tab:last-child {
+  border-right: none;
+}
+
+.brand-tab.active {
+  background: var(--green-light);
+  color: var(--white);
+}
+
+.brand-tab:not(.active):hover {
+  background: var(--green-badge-bg);
+  color: var(--green-light);
+}
+
+.brand-panel {
+  display: none;
+}
+
+.brand-panel.active {
+  display: block;
+}
+
+.brand-card {
+  padding: 20px 12px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transition: all var(--transition);
+  cursor: pointer;
+}
+
+.brand-card:hover {
+  border-color: var(--green-light);
+  background: var(--white);
+  transform: translateY(-2px);
+}
+
+.brand-logo-box {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-logo-box img {
+  max-width: 90px;
+  max-height: 90px;
+  object-fit: contain;
+}
+
+.brand-card h3 {
+  margin: 0;
+  color: var(--black);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  text-align: center;
+}
+
+/* ── Testimonials ── */
+.testimonial-card {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+  margin: 0.5rem;
+}
+
+.testimonial-card p {
+  color: var(--muted);
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.testimonial-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Owl Carousel overrides */
+.testimonial-carousel .owl-stage-outer {
+  padding: 1rem 0;
+}
+
+.testimonial-carousel .owl-nav {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.testimonial-carousel .owl-nav button {
+  pointer-events: auto;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50% !important;
+  background: var(--white) !important;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  color: var(--green) !important;
+  font-size: 1.5rem !important;
+  transition: all var(--transition);
+}
+
+.testimonial-carousel .owl-nav button:hover {
+  background: var(--green) !important;
+  color: var(--white) !important;
+}
+
+.testimonial-carousel .owl-nav button.owl-prev { margin-left: -1.5rem; }
+.testimonial-carousel .owl-nav button.owl-next { margin-right: -1.5rem; }
+
+.testimonial-carousel .owl-dots {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.testimonial-carousel .owl-dot span {
+  width: 0.75rem;
+  height: 0.75rem;
+  background: #BCCBB9;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0 0.25rem;
+  transition: all var(--transition);
+}
+
+.testimonial-carousel .owl-dot.active span {
+  background: var(--green);
+  width: 2rem;
+  border-radius: 50px;
+}
+
+/* ── Location Cards ── */
+.location-card {
+  height: 58px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.location-card img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.location-card span {
+  color: var(--black);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 500;
+}
+
+/* ── FAQ ── */
+.faq-item {
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.faq-item.active {
+  background: var(--green-bg-tint);
+  border: 1px solid var(--green-border);
+}
+
+.faq-question {
+  width: 100%;
+  min-height: 68px;
+  border: none;
+  background: transparent;
+  padding: 20px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.faq-question span {
+  color: var(--black);
+  font-family: var(--font);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.faq-question img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 25px 24px;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+.faq-answer p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+}

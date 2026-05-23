@@ -1,0 +1,1629 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Service My Car | Fast, Convenient Car Servicing in Dubai</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Material Symbols -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Owl Carousel -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+    />
+
+    <!-- Stylesheets (split by concern) -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <!-- ==============================
+       UTILITY BAR
+  ================================= -->
+    <div class="utility-bar d-none d-md-flex">
+      <div class="utility-container">
+        <div class="utility-left">
+          <a href="mailto:Info@Servicemycar.Com" class="utility-link">
+            <img src="./assets/icons/mail.svg" alt="Mail" class="icon-sm" />
+            <span>Info@Servicemycar.Com</span>
+          </a>
+          <a href="tel:+9158992345" class="utility-link">
+            <img src="./assets/icons/phone.svg" alt="Phone" class="icon-sm" />
+            <span>+91-58992345</span>
+          </a>
+        </div>
+
+        <div class="search-box">
+          <input
+            type="text"
+            placeholder="Search for anything"
+            aria-label="Search"
+          />
+          <img
+            src="./assets/icons/search.svg"
+            alt=""
+            class="icon-sm"
+            aria-hidden="true"
+          />
+        </div>
+
+        <div class="utility-right">
+          <a href="#" class="utility-link">
+            <img
+              src="./assets/icons/whatsapp.svg"
+              alt="WhatsApp"
+              class="icon-sm"
+            />
+            <span>Whatsapp Channel</span>
+          </a>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"
+              ><img src="./assets/icons/facebook.svg" alt=""
+            /></a>
+            <a href="#" aria-label="YouTube"
+              ><img src="./assets/icons/youtube.svg" alt=""
+            /></a>
+            <a href="#" aria-label="TikTok"
+              ><img src="./assets/icons/tiktok.svg" alt=""
+            /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==============================
+     NAVIGATION
+================================= -->
+    <nav class="main-header navbar navbar-expand-lg sticky-top">
+      <div class="main-header-container">
+        <!-- Logo -->
+        <a class="navbar-brand main-logo" href="#">
+          <img src="./assets/images/logo.svg" alt="Service My Car" />
+        </a>
+
+        <!-- Mobile Actions -->
+        <div class="mobile-header-actions">
+          <button
+            class="navbar-toggler main-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#mobileMenu"
+            aria-controls="mobileMenu"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="desktop-nav">
+          <ul class="navbar-nav main-nav-links">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#how-it-works">How it Works</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+              >
+                Services
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="#services">Car Service</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#services">Car Repair</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#services">AC Service</a>
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+              >
+                Brands
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#brands">Toyota</a></li>
+                <li><a class="dropdown-item" href="#brands">Nissan</a></li>
+                <li><a class="dropdown-item" href="#brands">BMW</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#why-us">Why Us</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#locations">Locations</a>
+            </li>
+          </ul>
+          <button class="btn-login-green">Login</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ==============================
+     MOBILE OFFCANVAS MENU
+================================= -->
+    <div
+      class="offcanvas offcanvas-start mobile-menu"
+      tabindex="-1"
+      id="mobileMenu"
+      aria-labelledby="mobileMenuLabel"
+    >
+      <div class="mobile-menu-header">
+        <button
+          type="button"
+          class="mobile-back-btn"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        >
+          ←
+        </button>
+
+        <a href="#" class="mobile-menu-logo">
+          <img src="./assets/images/logo.svg" alt="Service My Car" />
+        </a>
+      </div>
+
+      <div class="offcanvas-body mobile-menu-body">
+        <ul class="mobile-nav-list">
+          <li>
+            <a
+              href="#"
+              class="mobile-nav-link active"
+              data-bs-dismiss="offcanvas"
+            >
+              <span class="mobile-icon">
+                <img src="./assets/icons/home.svg" alt="" />
+              </span>
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#how-it-works"
+              class="mobile-nav-link"
+              data-bs-dismiss="offcanvas"
+            >
+              <span class="mobile-icon">
+                <img src="./assets/icons/tools.svg" alt="" />
+              </span>
+              How It Works
+            </a>
+          </li>
+
+          <li>
+            <button
+              class="mobile-nav-link mobile-dropdown-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#mobileServices"
+              aria-expanded="false"
+            >
+              <span>
+                <span class="mobile-icon">
+                  <img src="./assets/icons/service.svg" alt="" />
+                </span>
+                Services
+              </span>
+              <span class="mobile-arrow">›</span>
+            </button>
+
+            <div class="collapse mobile-submenu" id="mobileServices">
+              <a href="#services" data-bs-dismiss="offcanvas">Car Service</a>
+              <a href="#services" data-bs-dismiss="offcanvas">Car Repair</a>
+              <a href="#services" data-bs-dismiss="offcanvas">AC Service</a>
+            </div>
+          </li>
+
+          <li>
+            <button
+              class="mobile-nav-link mobile-dropdown-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#mobileBrands"
+              aria-expanded="false"
+            >
+              <span>
+                <span class="mobile-icon">
+                  <img src="./assets/icons/brand.svg" alt="" />
+                </span>
+                Brands
+              </span>
+              <span class="mobile-arrow">›</span>
+            </button>
+
+            <div class="collapse mobile-submenu" id="mobileBrands">
+              <a href="#brands" data-bs-dismiss="offcanvas">Toyota</a>
+              <a href="#brands" data-bs-dismiss="offcanvas">Nissan</a>
+              <a href="#brands" data-bs-dismiss="offcanvas">BMW</a>
+            </div>
+          </li>
+        </ul>
+
+        <div class="mobile-menu-divider"></div>
+
+        <button class="mobile-country-btn">
+          <span class="flag-box"></span>
+          UAE
+          <span class="mobile-down">⌄</span>
+        </button>
+
+        <a href="tel:+971000000000" class="mobile-callback-btn">
+          <span>📞</span>
+          Request a Callback
+        </a>
+
+        <button class="mobile-signup-btn">🔒 Signup/Login</button>
+      </div>
+    </div>
+    <!-- ==============================
+       HERO
+  ================================= -->
+    <section class="hero-section">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge">UAE's #1 Car Service Network</div>
+        <h1 class="hero-title">
+          Fast, Convenient Car <br />
+          Servicing in <span>Dubai.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Book online. Pickup, servicing, diagnostics, repair &amp; delivery
+          service it at our premium workshops, and deliver it back across UAE.
+        </p>
+      </div>
+
+      <div class="booking-widget">
+        <div class="booking-form-row">
+          <div class="booking-field">
+            <label for="vehicle-brand"
+              >Vehicle Brand <span aria-hidden="true">*</span></label
+            >
+            <select id="vehicle-brand" aria-required="true">
+              <option value="">Select Brand</option>
+              <option>Toyota</option>
+              <option>BMW</option>
+              <option>Mercedes</option>
+              <option>Nissan</option>
+            </select>
+          </div>
+          <div class="booking-field">
+            <label for="vehicle-model"
+              >Vehicle Model <span aria-hidden="true">*</span></label
+            >
+            <select id="vehicle-model" aria-required="true">
+              <option value="">Select Model</option>
+            </select>
+          </div>
+          <div class="booking-field">
+            <label for="vehicle-year"
+              >Model Year <span aria-hidden="true">*</span></label
+            >
+            <select id="vehicle-year" aria-required="true">
+              <option value="">Select Year</option>
+              <option>2024</option>
+              <option>2023</option>
+              <option>2022</option>
+              <option>2021</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="booking-bottom-row">
+          <div
+            class="rating-box"
+            aria-label="4.9 out of 5 stars based on 10000+ reviews"
+          >
+            <div class="rating-stars" aria-hidden="true">★★★★★</div>
+            <div class="rating-text">
+              <strong>4.9/5</strong>
+              <span>Based on 10000+ Reviews</span>
+            </div>
+          </div>
+          <div class="booking-actions">
+            <button class="btn-outline-green">Get Instant Quote</button>
+            <button class="btn-solid-green">Book Service</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       QUICK SERVICES GRID
+  ================================= -->
+    <section
+      class="quick-services-section"
+      id="how-it-works"
+      aria-label="Quick Services"
+    >
+      <div class="container">
+        <div class="quick-services-grid">
+          <div class="service-icon-card">
+            <span class="badge-offer">Special Offer</span>
+            <img
+              src="./assets/icons/car-service.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="service-label">Car Service</span>
+          </div>
+          <div class="service-icon-card">
+            <span class="badge-offer">Frequently Used</span>
+            <img
+              src="./assets/icons/mobile-service.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="service-label">Mobile Service</span>
+          </div>
+          <div class="service-icon-card">
+            <img
+              src="./assets/icons/car-repair.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="service-label">Car Repair</span>
+          </div>
+          <div class="service-icon-card">
+            <span class="badge-offer">New Service</span>
+            <img
+              src="./assets/icons/history-report.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="service-label">Vehicle History<br />Report</span>
+          </div>
+          <div class="service-icon-card">
+            <span class="badge-offer">New Service</span>
+            <img
+              src="./assets/icons/car-evaluation.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="service-label">Car Evaluation</span>
+          </div>
+          <div class="service-icon-card">
+            <img
+              src="./assets/icons/car-renewal.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="service-label">Car Renewal</span>
+          </div>
+          <div class="service-icon-card">
+            <span class="badge-offer">Top Selling</span>
+            <img
+              src="./assets/icons/service-contract.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="service-label">Service Contract</span>
+          </div>
+          <div class="service-icon-card">
+            <img
+              src="./assets/icons/car-detailing.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="service-label">Car Detailing</span>
+          </div>
+          <div class="service-icon-card">
+            <span class="badge-offer">New Service</span>
+            <img
+              src="./assets/icons/courtesy-car.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="service-label">Courtesy Car</span>
+          </div>
+          <div class="more-services-card">
+            <p>Stay Updated!</p>
+            <h3>More Services <span>On Its Way</span></h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       PRICING SEGMENT
+  ================================= -->
+    <section class="pricing-segment-section">
+      <div class="pricing-segment-container">
+        <div class="pricing-left">
+          <div class="customer-avatars" aria-hidden="true">
+            <img src="./assets/images/customer-1.png" alt="" />
+            <img src="./assets/images/customer-2.png" alt="" />
+            <img src="./assets/images/customer-3.png" alt="" />
+            <img src="./assets/images/customer-4.png" alt="" />
+          </div>
+          <div class="customer-stars" aria-hidden="true">★★★★★</div>
+          <h4 class="happy-customers">2500+ Happy Customers</h4>
+          <span class="section-pill">Service My Car</span>
+          <h2 class="pricing-title">
+            Car Service Pricing for <br />Every Car Segment
+          </h2>
+          <p class="pricing-description">
+            At Service My Car, we deliver affordable, convenient, and reliable
+            car maintenance and repair solutions with complete transparency,
+            supported by clear processes, strict quality checks, and a
+            customer-first approach.
+          </p>
+          <a href="#" class="btn-solid-green">View Service Packages</a>
+        </div>
+
+        <div class="pricing-right">
+          <img
+            src="./assets/images/service-garage.png"
+            alt="Car service garage"
+            class="garage-img"
+          />
+          <div class="discount-card">
+            <div class="discount-top">
+              <h3>15%</h3>
+              <span>MYCAR00A12</span>
+            </div>
+            <h4>Super Discount for Your First Service</h4>
+            <p>Use discount code at checkout.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       CTA PROMO CARDS
+  ================================= -->
+    <section class="cta-section" aria-label="Promotions">
+      <div class="cta-container">
+        <div class="cta-card cta-card-dark">
+          <div class="cta-content">
+            <span class="cta-badge">T&amp;C Applied</span>
+            <h2>Free Car Pickup &amp; Delivery</h2>
+            <p>Handled by Professional Drivers for Your Convenience</p>
+            <a href="#" class="cta-btn"
+              >Enquiry Service <span aria-hidden="true">↗</span></a
+            >
+          </div>
+          <img
+            src="./assets/images/red-car.png"
+            alt=""
+            class="cta-car-img cta-red-car"
+            aria-hidden="true"
+          />
+        </div>
+
+        <div class="cta-card cta-card-green">
+          <div class="cta-content">
+            <span class="cta-badge">Special Offer</span>
+            <h2>Unbeatable Servicing Prices</h2>
+            <p>Get 10% Off on Your First Booking</p>
+            <a href="#" class="cta-btn"
+              >Get Free Quote <span aria-hidden="true">↗</span></a
+            >
+          </div>
+          <img
+            src="./assets/images/black-car.png"
+            alt=""
+            class="cta-car-img cta-black-car"
+            aria-hidden="true"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       SERVICES CATALOG
+  ================================= -->
+    <section class="services-section" id="services">
+      <div class="services-container">
+        <div class="services-heading">
+          <span class="label-green section-pill">Our Services</span>
+          <h2>Everything Your Car Needs</h2>
+          <p>
+            From quick oil changes to full servicing — transparent pricing,
+            certified mechanics, and genuine parts every time.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <a href="#" class="service-card">
+            <div class="service-icon-box">
+              <img src="./assets/icons/oil 1.png" alt="" />
+            </div>
+            <h3>Oil Change</h3>
+            <p>
+              Full synthetic or semi-synthetic oil change with filter
+              replacement.
+            </p>
+            <div class="service-card-footer">
+              <div class="service-price">
+                <span class="price-label">From</span>
+                <span class="price-value">AED 149</span>
+                <span class="mrp-price">AED 149</span>
+              </div>
+              <!-- <img
+                src="./assets/icons/arrow-up-right.svg"
+                alt=""
+                class="icon-sm"
+              /> -->
+            </div>
+          </a>
+
+          <a href="#" class="service-card">
+            <div class="service-icon-box">
+              <img src="./assets/icons/ac-service.png" alt="" />
+            </div>
+            <h3>AC Service</h3>
+            <p>
+              AC gas refill, compressor check, and full cooling system
+              inspection.
+            </p>
+            <div class="service-card-footer">
+              <div class="service-price">
+                <span class="price-label">From</span>
+                <span class="price-value">AED 199</span>
+              </div>
+              <!-- <img
+                src="./assets/icons/arrow-up-right.svg"
+                alt=""
+                class="icon-sm"
+              /> -->
+            </div>
+          </a>
+
+          <a href="#" class="service-card">
+            <div class="service-icon-box">
+              <img src="./assets/icons/flat-tire 1.png" alt="" />
+            </div>
+            <h3>Tyre Service</h3>
+            <p>Tyre rotation, balancing, alignment, and puncture repair.</p>
+            <div class="service-card-footer">
+              <div class="service-price">
+                <span class="price-label">From</span>
+                <span class="price-value">AED 99</span>
+              </div>
+              <!-- <img
+                src="./assets/icons/arrow-up-right.svg"
+                alt=""
+                class="icon-sm"
+              /> -->
+            </div>
+          </a>
+
+          <a href="#" class="service-card">
+            <div class="service-icon-box">
+              <img src="./assets/icons/car 1.png" alt="" />
+            </div>
+            <h3>Full Service</h3>
+            <p>
+              Comprehensive 50-point inspection, all fluids, filters and checks.
+            </p>
+            <div class="service-card-footer">
+              <div class="service-price">
+                <span class="price-label">From</span>
+                <span class="price-value">AED 399</span>
+              </div>
+              <!-- <img
+                src="./assets/icons/arrow-up-right.svg"
+                alt=""
+                class="icon-sm"
+              /> -->
+            </div>
+          </a>
+
+          <a href="#" class="service-card">
+            <div class="service-icon-box">
+              <img src="./assets/icons/brakes 1.png" alt="" />
+            </div>
+            <h3>Brake Service</h3>
+            <p>
+              Brake pad replacement, rotor inspection and complete braking
+              diagnostics.
+            </p>
+            <div class="service-card-footer">
+              <div class="service-price">
+                <span class="price-label">From</span>
+                <span class="price-value">AED 179</span>
+              </div>
+              <!-- <img
+                src="./assets/icons/arrow-up-right.svg"
+                alt=""
+                class="icon-sm"
+              /> -->
+            </div>
+          </a>
+
+          <a href="#" class="service-card">
+            <div class="service-icon-box">
+              <img src="./assets/icons/car-battery 1.png" alt="" />
+            </div>
+            <h3>Battery Service</h3>
+            <p>
+              Battery health check, replacement, charging and terminal cleaning.
+            </p>
+            <div class="service-card-footer">
+              <div class="service-price">
+                <span class="price-label">From</span>
+                <span class="price-value">AED 129</span>
+              </div>
+              <!-- <img
+                src="./assets/icons/arrow-up-right.svg"
+                alt=""
+                class="icon-sm"
+              /> -->
+            </div>
+          </a>
+
+          <a href="#" class="service-card">
+            <div class="service-icon-box">
+              <img src="./assets/icons/car-renewal.svg" alt="" />
+            </div>
+            <h3>Car Wash</h3>
+            <p>
+              Interior and exterior wash with premium cleaning and finishing.
+            </p>
+            <div class="service-card-footer">
+              <div class="service-price">
+                <span class="price-label">From</span>
+                <span class="price-value">AED 59</span>
+              </div>
+              <!-- <img
+                src="./assets/icons/arrow-up-right.svg"
+                alt=""
+                class="icon-sm"
+              /> -->
+            </div>
+          </a>
+
+          <a href="#" class="service-card">
+            <div class="service-icon-box">
+              <img src="./assets/icons/car-evaluation.svg" alt="" />
+            </div>
+            <h3>Engine Diagnostic</h3>
+            <p>
+              Advanced scanner-based inspection to detect and resolve engine
+              issues.
+            </p>
+            <div class="service-card-footer">
+              <div class="service-price">
+                <span class="price-label">From</span>
+                <span class="price-value">AED 149</span>
+              </div>
+              <!-- <img
+                src="./assets/icons/arrow-up-right.svg"
+                alt=""
+                class="icon-sm"
+              /> -->
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       WHY CHOOSE US
+  ================================= -->
+    <section class="why-choose-section" id="why-us">
+      <div class="why-green-bg" aria-hidden="true"></div>
+
+      <div class="why-container">
+        <div class="why-heading">
+          <span class="badge-light-green section-pill">Why Choose Us</span>
+          <h2>The Standard Dubai Deserves</h2>
+          <p>
+            We built Service My Car because car owners in Dubai deserve better.
+            Here's our promise.
+          </p>
+        </div>
+
+        <div class="why-features-card">
+          <div class="why-feature-item">
+            <div class="why-icon-box">
+              <img src="./assets/icons/mechanic.png" alt="" />
+            </div>
+            <div>
+              <h3>Certified Mechanics</h3>
+              <p>Manufacturer certifications &amp; regular ongoing training.</p>
+            </div>
+          </div>
+          <div class="why-feature-item">
+            <div class="why-icon-box">
+              <img src="./assets/icons/car-parts.png" alt="" />
+            </div>
+            <div>
+              <h3>Genuine Parts</h3>
+              <p>OEM-approved parts with full warranties. No shortcuts.</p>
+            </div>
+          </div>
+          <div class="why-feature-item">
+            <div class="why-icon-box">
+              <img src="./assets/icons/transparent.png" alt="" />
+            </div>
+            <div>
+              <h3>Transparent Pricing</h3>
+              <p>
+                Upfront quotes with zero hidden fees. What you see is what you
+                pay.
+              </p>
+            </div>
+          </div>
+          <div class="why-feature-item">
+            <div class="why-icon-box">
+              <img src="./assets/icons/free-pickup.png" alt="" />
+            </div>
+            <div>
+              <h3>Free Pickup &amp; Drop</h3>
+              <p>
+                We collect your car from anywhere in Dubai and return it after
+                service.
+              </p>
+            </div>
+          </div>
+          <div class="why-feature-item">
+            <div class="why-icon-box">
+              <img src="./assets/icons/warranty.png" alt="" />
+            </div>
+            <div>
+              <h3>1 Year Warranty</h3>
+              <p>
+                All parts and labour covered by our 12-month, 20,000 km
+                warranty.
+              </p>
+            </div>
+          </div>
+          <div class="why-feature-item">
+            <div class="why-icon-box">
+              <img src="./assets/icons/same-day-service.png" alt="" />
+            </div>
+            <div>
+              <h3>Same Day Service</h3>
+              <p>Most services are completed &amp; returned the same day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       BRAND EXPERTISE
+  ================================= -->
+    <section class="brand-expertise-section" id="brands">
+      <div class="brand-expertise-container">
+        <div class="brand-content-wrap">
+          <div class="brand-heading">
+            <span class="badge-light-green section-pill">We Service All Major Brands</span>
+            <h2>Your Car, Our Expertise</h2>
+            <p>
+              We built Service My Car because car owners in Dubai deserve
+              better. Here's our promise.
+            </p>
+          </div>
+
+          <div
+            class="brand-tabs"
+            role="tablist"
+            aria-label="Car brands by region"
+          >
+            <button
+              class="brand-tab active"
+              data-brand-tab="european"
+              role="tab"
+              aria-selected="true"
+            >
+              European
+            </button>
+            <button
+              class="brand-tab"
+              data-brand-tab="american"
+              role="tab"
+              aria-selected="false"
+            >
+              American
+            </button>
+            <button
+              class="brand-tab"
+              data-brand-tab="chinese"
+              role="tab"
+              aria-selected="false"
+            >
+              Chinese
+            </button>
+            <button
+              class="brand-tab"
+              data-brand-tab="ev"
+              role="tab"
+              aria-selected="false"
+            >
+              EV
+            </button>
+            <button
+              class="brand-tab"
+              data-brand-tab="japanese"
+              role="tab"
+              aria-selected="false"
+            >
+              Japanese
+            </button>
+            <button
+              class="brand-tab"
+              data-brand-tab="korean"
+              role="tab"
+              aria-selected="false"
+            >
+              Korean
+            </button>
+            <button
+              class="brand-tab"
+              data-brand-tab="french"
+              role="tab"
+              aria-selected="false"
+            >
+              French
+            </button>
+            <button
+              class="brand-tab"
+              data-brand-tab="commercial"
+              role="tab"
+              aria-selected="false"
+            >
+              Commercial
+            </button>
+          </div>
+
+          <div class="brand-panel active" id="european" role="tabpanel">
+            <div class="brand-grid">
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="../assets/brands/toyota-logo.png" alt="Toyota" />
+                </div>
+                <h3>Toyota</h3>
+              </div>
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="../assets/brands/audi-logo.png" alt="Audi" />
+                </div>
+                <h3>AUDI</h3>
+              </div>
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="../assets/brands/bmw-logo.png" alt="BMW" />
+                </div>
+                <h3>BMW</h3>
+              </div>
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img
+                    src="../assets/brands/mercedesbenz-logo.png"
+                    alt="Mercedes-Benz"
+                  />
+                </div>
+                <h3>Mercedes-Benz</h3>
+              </div>
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img
+                    src="../assets/brands/landrover-logo.png"
+                    alt="Land Rover"
+                  />
+                </div>
+                <h3>Land Rover</h3>
+              </div>
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img
+                    src="../assets/brands/volkswagan-logo.png"
+                    alt="Volkswagen"
+                  />
+                </div>
+                <h3>Volkswagen</h3>
+              </div>
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img
+                    src="../assets/brands/rollsroyce-logo.png"
+                    alt="Rolls-Royce"
+                  />
+                </div>
+                <h3>Rolls-Royce</h3>
+              </div>
+            </div>
+          </div>
+          <div class="brand-panel" id="american" role="tabpanel">
+            <div class="brand-grid">
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="./assets/brands/ford.svg" alt="Ford" />
+                </div>
+                <h3>Ford</h3>
+              </div>
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="./assets/brands/chevrolet.svg" alt="Chevrolet" />
+                </div>
+                <h3>Chevrolet</h3>
+              </div>
+            </div>
+          </div>
+          <div class="brand-panel" id="chinese" role="tabpanel">
+            <div class="brand-grid">
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="./assets/brands/byd.svg" alt="BYD" />
+                </div>
+                <h3>BYD</h3>
+              </div>
+            </div>
+          </div>
+          <div class="brand-panel" id="ev" role="tabpanel">
+            <div class="brand-grid">
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="./assets/brands/tesla.svg" alt="Tesla" />
+                </div>
+                <h3>Tesla</h3>
+              </div>
+            </div>
+          </div>
+          <div class="brand-panel" id="japanese" role="tabpanel">
+            <div class="brand-grid">
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="./assets/brands/toyota.svg" alt="Toyota" />
+                </div>
+                <h3>Toyota</h3>
+              </div>
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="./assets/brands/nissan.svg" alt="Nissan" />
+                </div>
+                <h3>Nissan</h3>
+              </div>
+            </div>
+          </div>
+          <div class="brand-panel" id="korean" role="tabpanel">
+            <div class="brand-grid">
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="./assets/brands/hyundai.svg" alt="Hyundai" />
+                </div>
+                <h3>Hyundai</h3>
+              </div>
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="./assets/brands/kia.svg" alt="Kia" />
+                </div>
+                <h3>Kia</h3>
+              </div>
+            </div>
+          </div>
+          <div class="brand-panel" id="french" role="tabpanel">
+            <div class="brand-grid">
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="./assets/brands/renault.svg" alt="Renault" />
+                </div>
+                <h3>Renault</h3>
+              </div>
+            </div>
+          </div>
+          <div class="brand-panel" id="commercial" role="tabpanel">
+            <div class="brand-grid">
+              <div class="brand-card">
+                <div class="brand-logo-box">
+                  <img src="./assets/brands/isuzu.svg" alt="Isuzu" />
+                </div>
+                <h3>Isuzu</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="brand-enquiry-row">
+            <p>Don't See Your Brand? We Service All Makes And Models</p>
+            <a href="#"
+              >Enquiry Now
+              <img src="../assets/icons/Vector.png" alt=""
+            /></a>
+          </div>
+        </div>
+
+        <div class="vehicle-help-box">
+          <div class="vehicle-help-content">
+            <span>Need Help?</span>
+            <h2>Finding the Right Service for Your Vehicle?</h2>
+            <p>Our Service Experts Can Help. Call for immediate assistance.</p>
+            <div class="free-assistance">
+              <em>Free Assistance</em>
+              <a href="tel:+9158023456">+9158023456</a>
+            </div>
+          </div>
+          <a href="#" class="btn-solid-green">Generate Free Vehicle Report</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       CUSTOMER REVIEWS
+  ================================= -->
+    <section class="py-5 bg-light customer_reviews" id="reviews">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="label-green section-pill">Customer Reviews</span>
+          <h2 class="mt-2">Trusted by Dubai Professionals</h2>
+          <p class="text-muted">
+            Over 10,000 happy customers across Dubai and counting.
+          </p>
+        </div>
+
+        <div class="owl-carousel testimonial-carousel">
+          <div class="testimonial-card">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>
+              "Unbelievably convenient. They picked up my Land Cruiser from my
+              office at DIFC, did the full service, and returned it before I
+              finished my meetings. Transparent invoice, no surprises."
+            </p>
+            <div class="d-flex align-items-center gap-3">
+              <img
+  src="https://lh3.googleusercontent.com/aida-public/AB6AXuApOLe-ewbAGWqoxwABEyF_ZoIl0qZhZAG0blAR8b8iPboz71PxpYB64L7YJH1HCDMIkI1NXEMhH7xfPGKq6eRQL-eIf6F0AxJaW-XrD19XIK_WcfSMET51tQf-Bs0yQWFFdIq6rPzwf5RJzks2q48vtsKQTF1hPIhn7OmGAjmk4ExylREKE5V-_9wVMPJNLucZdGcbPq0hgartBL4rGSWrD6wv3fNmlnyNtNJVGP0tdcowzh465O4-Wvzn1mJBN_sShRAAD820K84"
+  alt="Ahmed Al Rashid"
+  class="testimonial-avatar"
+/>
+              <div>
+                <h6 class="mb-0 fw-semibold">Ahmed Al Rashid</h6>
+                <small class="text-muted"
+                  >Toyota Land Cruiser – Downtown Dubai</small
+                >
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>
+              "I was skeptical at first, but the quality of work is genuinely
+              impressive. My AC was gone in July — they fixed it same day. Cold
+              air, certified parts. Highly recommend."
+            </p>
+            <div class="d-flex align-items-center gap-3">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzql8r0cM0_5qi3miBr-Gk_O2YPW3GbuiBDUsbnAa8Z55p-VFDaIKsAoXot-BvakgYtgbI373XFIyWN8B4tt2zXWBvgt99yU5pC2S-ecFrAJeUvHuTKrqPOQOcmKrIbOYg7W_0jkrzMl5bA6qcu14qLEZn4_hVxrJBvNYul3PmZ35cGvsZjDrdd2JK0YqUgCwZvnvBZzM2PVoBai7p3YEE2D1UaUSKURvEMz7l8fd9m4xt3dfYdkuo_kvh7ApTLSc7lZlO97HVE-A"
+                alt="Mohammed Khalid"
+                class="testimonial-avatar"
+                width="48"
+                height="48"
+              />
+              <div>
+                <h6 class="mb-0 fw-semibold">Mohammed Khalid</h6>
+                <small class="text-muted">Nissan Patrol – Al Barsha</small>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>
+              "Best car service experience in Dubai by far. The online booking
+              took 2 minutes. No waiting, no haggling. The 1-year warranty gives
+              total peace of mind."
+            </p>
+            <div class="d-flex align-items-center gap-3">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsryAB2eRhGqBCkNumH7V0bn38o-UPCQ5_vkwXxIexGn9zkXLrk91AoCehL7n5u_9ftf2Oq5kbIzT5cmrjOb96woQDwrLGouad2waHBHA3TyrJs1vLkYcwP8xek_mhQfkIiKHSMJsxVOn3U_xbZMTVFFFIyq37DFNe4-OlcE3cB-vLm3n0Iqkn9vJn7oHdo4VZCtGsd42-iRSPVncDp1uWnKVhYVE6c8ihpKHMKyUSlmlOMvNGXFkh5630VrvyHLAdz3u5c7fTd14"
+                alt="Sarah Mitchell"
+                class="testimonial-avatar"
+                width="48"
+                height="48"
+              />
+              <div>
+                <h6 class="mb-0 fw-semibold">Sarah Mitchell</h6>
+                <small class="text-muted">BMW 5 Series – Dubai Marina</small>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>
+              "Professional service from start to finish. The team was punctual,
+              kept me informed throughout, and the pricing was exactly as
+              quoted. Will definitely use again!"
+            </p>
+            <div class="d-flex align-items-center gap-3">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuApOLe-ewbAGWqoxwABEyF_ZoIl0qZhZAG0blAR8b8iPboz71PxpYB64L7YJH1HCDMIkI1NXEMhH7xfPGKq6eRQL-eIf6F0AxJaW-XrD19XIK_WcfSMET51tQf-Bs0yQWFFdIq6rPzwf5RJzks2q48vtsKQTF1hPIhn7OmGAjmk4ExylREKE5V-_9wVMPJNLucZdGcbPq0hgartBL4rGSWrD6wv3fNmlnyNtNJVGP0tdcowzh465O4-Wvzn1mJBN_sShRAAD820K84"
+                alt="Omar Hassan"
+                class="testimonial-avatar"
+                width="48"
+                height="48"
+              />
+              <div>
+                <h6 class="mb-0 fw-semibold">Omar Hassan</h6>
+                <small class="text-muted">Mercedes C-Class – JBR</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-item">
+            <h3>10,000+</h3>
+            <p>Happy Customers</p>
+          </div>
+          <div class="stat-item">
+            <h3>35,000+</h3>
+            <p>Services Completed</p>
+          </div>
+          <div class="stat-item">
+            <h3>550+</h3>
+            <p>Certified Mechanics</p>
+          </div>
+          <div class="stat-item">
+            <h3>99%</h3>
+            <p>Satisfaction Rate</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       LOCATIONS
+  ================================= -->
+    <section class="dubai-locations-section" id="locations">
+      <div class="dubai-locations-container">
+        <div class="locations-heading">
+          <span class="section-pill">Our Covering Areas</span>
+          <h2>Serving All of Dubai</h2>
+          <p>
+            Wherever you are in Dubai, we come to you. Free pickup and drop-off
+            across all major areas.
+          </p>
+        </div>
+
+        <div class="locations-content-box">
+          <div class="locations-grid">
+            <div class="location-card">
+              <img src="./assets/icons/location-pin.png" alt="" /><span
+                >Downtown Dubai</span
+              >
+            </div>
+            <div class="location-card">
+              <img src="./assets/icons/location-pin.png" alt="" /><span
+                >Dubai Marina</span
+              >
+            </div>
+            <div class="location-card">
+              <img src="./assets/icons/location-pin.png" alt="" /><span
+                >Jumeirah Beach</span
+              >
+            </div>
+            <div class="location-card">
+              <img src="./assets/icons/location-pin.png" alt="" /><span
+                >Business Bay</span
+              >
+            </div>
+            <div class="location-card">
+              <img src="./assets/icons/location-pin.png" alt="" /><span
+                >Jumeirah</span
+              >
+            </div>
+            <div class="location-card">
+              <img src="./assets/icons/location-pin.png" alt="" /><span
+                >Al Barsha</span
+              >
+            </div>
+            <div class="location-card">
+              <img src="./assets/icons/location-pin.png" alt="" /><span
+                >Deira</span
+              >
+            </div>
+            <div class="location-card">
+              <img src="./assets/icons/location-pin.png" alt="" /><span
+                >Bur Dubai</span
+              >
+            </div>
+            <div class="location-card">
+              <img src="./assets/icons/location-pin.png" alt="" /><span
+                >DIFC</span
+              >
+            </div>
+            <div class="location-card">
+              <img src="./assets/icons/location-pin.png" alt="" /><span
+                >Palm Jumeirah</span
+              >
+            </div>
+            <div class="location-card">
+              <img src="./assets/icons/location-pin.png" alt="" /><span
+                >Al Quoz</span
+              >
+            </div>
+            <div class="location-card">
+              <img src="./assets/icons/location-pin.png" alt="" /><span
+                >Sharjah</span
+              >
+            </div>
+          </div>
+
+          <div class="coverage-box">
+            <div>
+              <h3>Not In The List? We Likely Still Cover Your Area.</h3>
+              <p>
+                Call Us At <a href="tel:+971500SERVICE">+971 500 SERVICE</a> or
+                book online and we'll confirm coverage.
+              </p>
+            </div>
+            <a href="#" class="coverage-btn">
+              Locate Your Area
+              <img src="../assets/icons/Vector.png" alt="" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       FAQ
+  ================================= -->
+    <section class="faq-section" id="faq">
+      <div class="faq-container">
+        <div class="faq-heading">
+          <span class="section-pill">FAQ</span>
+          <h2>Questions? We've Got Answers.</h2>
+          <p>
+            Everything you need to know before your first booking. Still have a
+            question? <a href="#">Contact Us</a>
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item active">
+            <button class="faq-question" type="button" aria-expanded="true">
+              <span>How does the pickup and drop-off work?</span>
+              <img
+                src="../assets/icons/icon-arrow.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </button>
+            <div class="faq-answer">
+              <p>
+                Once you book online, our driver arrives at your specified Dubai
+                address at the chosen time. We collect your car, take it to our
+                certified workshop, complete the service, and return it —
+                usually within the same day. You get updates at every step.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Do you use genuine or OEM parts?</span>
+              <img
+                src="../assets/icons/icon-down.png"
+                alt=""
+                aria-hidden="true"
+              />
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, we use genuine or OEM-approved parts depending on your
+                service package.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>How long does a standard service take?</span>
+              <img
+                src="./assets/icons/icon-down.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </button>
+            <div class="faq-answer">
+              <p>Most standard services are completed within the same day.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Is there a warranty on the service?</span>
+              <img
+                src="./assets/icons/icon-down.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, selected parts and labour are covered under a 1-year /
+                20,000 km service warranty.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>How do I pay for the service?</span>
+              <img
+                src="./assets/icons/icon-down.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </button>
+            <div class="faq-answer">
+              <p>
+                You can pay online or after the service through available
+                payment options.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Can I track my car during the service?</span>
+              <img
+                src="./assets/icons/icon-down.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, you receive status updates during pickup, servicing, and
+                delivery.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>What car brands and models do you service?</span>
+              <img
+                src="./assets/icons/icon-down.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </button>
+            <div class="faq-answer">
+              <p>We service all major car brands and models across Dubai.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       APP PROMOTION
+  ================================= -->
+    <section class="app-service-section">
+      <div class="app-service-container">
+        <div class="app-service-left">
+          <span class="section-pill">Service At Your Pocket</span>
+          <h2>Seamless One Touch Service</h2>
+          <p>
+            Choose your desired service on our app or website. Fill in all
+            required details and choose a collection time slot.
+          </p>
+
+          <div class="app-download-row">
+            <img
+              src="./assets/images/qr-code.png"
+              alt="Scan to download"
+              class="qr-code-img"
+            />
+            <div class="app-download-content">
+              <span class="small-green-pill">T&amp;C Applied</span>
+              <h3>Scan for Free Promotional Codes &amp; Offers</h3>
+              <p>
+                Download the SERVICE MY CAR App and get up to 15% off on car
+                services.
+              </p>
+              <div class="app-link-form">
+                <div class="phone-prefix">
+                  <img src="./assets/images/ae1.png" alt="UAE" />
+                  <span>+971</span>
+                </div>
+                <button type="button">Send Me The Link</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="download-badges">
+            <a href="#"
+              ><img
+                src="./assets/images/google-play.png"
+                alt="Get it on Google Play"
+            /></a>
+            <a href="#"
+              ><img
+                src="./assets/images/apple.png"
+                alt="Download on the App Store"
+            /></a>
+            <a href="#"
+              ><img src="./assets/images/huwaei 1.png" alt="App Gallery"
+            /></a>
+          </div>
+        </div>
+
+        <div class="app-service-right">
+          <img
+            src="./assets/images/phone-hand.png"
+            alt="Service My Car mobile app"
+            class="phone-hand-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       MEDIA & AWARDS
+  ================================= -->
+    <section class="media-awards-section">
+      <div class="media-awards-container">
+        <div class="logo-row-block">
+          <div class="row-title">
+            <span>As Heard On</span>
+            <div aria-hidden="true"></div>
+          </div>
+          <div class="media-logo-row">
+            <img src="./assets/logos/radio-1.png" alt="Radio 1" />
+            <img src="./assets/logos/radio-2.png" alt="Channel 2" />
+            <img src="./assets/logos/radio-3.png" alt="Dubai Eye" />
+            <img src="./assets/logos/radio-4.png" alt="BBC 99" />
+            <img src="./assets/logos/radio-5.png" alt="Al Khaleej" />
+            <img src="./assets/logos/radio-6.png" alt="City 101.6" />
+            <img src="./assets/logos/radio-7.png" alt="Hit 96.7" />
+            <img src="./assets/logos/radio-8.png" alt="Radio 98.4" />
+            <img src="./assets/logos/radio-9.png" alt="Tag 91.1" />
+          </div>
+        </div>
+        <div class="logo-row-block">
+          <div class="row-title">
+            <span>Awards &amp; Recognitions</span>
+            <div aria-hidden="true"></div>
+          </div>
+          <div class="awards-logo-row">
+            <img
+              src="./assets/awards/award-1.png"
+              alt="Arabian Business 2018"
+            />
+            <img
+              src="./assets/awards/award-2.png"
+              alt="Arabian Business 2019"
+            />
+            <img src="./assets/awards/award-3.png" alt="Startup Award" />
+            <img src="./assets/awards/award-4.png" alt="Growth Award" />
+            <img src="./assets/awards/award-5.png" alt="CEO Award" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       FOOTER
+  ================================= -->
+    <footer class="footer-section">
+      <div class="footer-container">
+        <p class="footer-service-links">
+          Jaguar Service / Alfa Romeo Service / Dodge Service / Lincoln Service
+          / Cadillac Service / Bentley Service / Nissan Service / Toyota Service
+          / Peugeot Service / Renault Service / Geely Service / Mazda Service /
+          Mini Service / Porsche Service / Mitsubishi Service / Rolls Royce
+          Service / Volkswagen Service / Lamborghini Service / Mclaren Service
+        </p>
+
+        <div class="footer-main">
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Blogs</a></li>
+              <li><a href="#">Downloads</a></li>
+              <li><a href="#">EV Charge Installations</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Car Garage</a></li>
+              <li><a href="#">How It Works</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Need Help?</h3>
+            <ul>
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">Sitemap</a></li>
+              <li><a href="#">Apps</a></li>
+              <li><a href="#">Terms &amp; Conditions</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="#">Contact Us</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">About Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-column footer-business">
+            <h3>Business Information</h3>
+            <address>
+              <p>
+                Plot # 369 – 322 Street 21, Al Quoz<br />Industrial Area 4,
+                Dubai, UAE
+              </p>
+              <p>PO Box: 333761</p>
+            </address>
+            <div class="business-links">
+              <a href="tel:8002665464">Business Phone: 8002665464</a>
+              <a href="tel:0470338999">Phone: (04) 703 8999</a>
+              <a href="mailto:info@servicemycar.com">info@servicemycar.com</a>
+            </div>
+            <div class="store-badges">
+              <a href="#"
+                ><img
+                  src="./assets/images/google-play.png"
+                  alt="Get it on Google Play"
+              /></a>
+              <a href="#"
+                ><img
+                  src="./assets/images/apple.png"
+                  alt="Download on App Store"
+              /></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>2026 &copy; Copyright Service My Car</p>
+          <div class="security-badges">
+            <img src="./assets/images/pci-dss-certified 1.png" alt="PCI DSS Compliant" />
+            <img src="./assets/images/aws.png" alt="AWS" />
+            <img src="./assets/images/sectigo.png" alt="Secured by Sectigo" />
+          </div>
+          <div class="payment-badges">
+            <img src="./assets/images/visa.svg" alt="Visa" />
+            <img src="./assets/images/mastercard.png" alt="Mastercard" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
